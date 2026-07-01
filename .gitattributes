@@ -1,0 +1,16 @@
+# Normalize line endings: Git stores text files with LF in the repository and
+# checks them out with the platform's native endings. Silences the
+# "LF -> CRLF" warnings and keeps the history consistent across machines.
+* text=auto
+
+# Be explicit for the project's text types.
+*.R    text
+*.md   text
+*.txt  text
+*.bib  text
+
+# Binary files: never touch their bytes.
+*.pdf  binary
+*.png  binary
+*.rds  binary
+*.RData binary
